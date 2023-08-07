@@ -12,11 +12,11 @@ public class Lembrete implements Comparable<Lembrete> {
     private String descricao;
     // Devera ser expandido para uma data completa;
     // utilizar a classe Data do cadastro de pessoas;
-    private int dia; 
+    private Data dataDoLembrete;
     
-    public Lembrete(String descricao, int dia) {
+    public Lembrete(String descricao, Data dataDoLembrete) {
         this.descricao = descricao;
-        this.dia = dia;
+        this.dataDoLembrete = dataDoLembrete;
     }
     
     @Override
